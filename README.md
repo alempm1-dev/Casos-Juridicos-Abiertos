@@ -10,8 +10,6 @@ Relacionar la teoría jurídica con casos reales.
 Fomentar el acceso abierto al conocimiento jurídico.
 Crear una base de casos accesible para estudiantes.
 ¿Qué incluye cada caso?
-Cada caso puede contener:
-
 Resumen de los hechos.
 Normativa aplicable.
 Procedimiento seguido.
